@@ -92,7 +92,7 @@ The project includes **reusable prompt templates** for consistent agent behavior
 ```bash
 # Clone the repository
 git clone https://github.com/dentity007/Agentforce-Data-Aware-Agent.git
-cd agentforce-data-aware
+cd Agentforce-Data-Aware-Agent
 
 # Authenticate with Dev Hub
 sf org login web --alias devhub --set-default-dev-hub
