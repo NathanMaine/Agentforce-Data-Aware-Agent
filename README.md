@@ -6,6 +6,24 @@
 
 An intelligent Salesforce agent that combines **schema discovery**, **dynamic action routing**, **input validation**, and **knowledge-grounded responses** for enterprise-grade AI automation.
 
+<!-- current-status:start -->
+## Current status (2026-12-27)
+
+**Changed in this update**
+
+- Fixed an unescaped ampersand that stopped a static resource metadata file from parsing.
+- Corrected the folder name in the setup steps.
+- Removed personal file paths from the changelog and docs, and updated `.gitignore`.
+
+**Checked**
+
+- XML files parse, and the JavaScript outside the Lightning components passes a syntax check.
+
+**Not checked**
+
+- Apex tests and deployment. Both need a Salesforce org.
+<!-- current-status:end -->
+
 ## 🎯 Core Capabilities
 
 ### **Dynamic Schema Discovery**
