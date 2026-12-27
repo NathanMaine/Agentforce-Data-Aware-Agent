@@ -70,4 +70,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Basic Salesforce DX structure
 - Core architecture documentation
 - Initial deployment scripts</content>
-<parameter name="filePath">/Users/nmaine/Downloads/agentforce-data-aware/CHANGELOG.md
+<parameter name="filePath">~/Downloads/agentforce-data-aware/CHANGELOG.md

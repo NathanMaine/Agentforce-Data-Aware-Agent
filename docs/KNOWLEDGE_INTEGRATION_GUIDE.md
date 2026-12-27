@@ -193,4 +193,4 @@ Both planners (`AutoDataAwarePlanner` and `PersonalShoppingPlanner`) now include
 - [Planner Instructions](docs/planner/PLANNER_INSTRUCTIONS.md)
 - [Agentforce Data-Aware Agent](docs/Team_Playbook.md)
 - [Personal Shopping Assistant](docs/conversation-demo.md)</content>
-<parameter name="filePath">/Users/nmaine/Downloads/agentforce-data-aware/docs/KNOWLEDGE_INTEGRATION_GUIDE.md
+<parameter name="filePath">~/Downloads/agentforce-data-aware/docs/KNOWLEDGE_INTEGRATION_GUIDE.md
