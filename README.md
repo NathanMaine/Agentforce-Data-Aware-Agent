@@ -7,7 +7,9 @@
 An intelligent Salesforce agent that combines **schema discovery**, **dynamic action routing**, **input validation**, and **knowledge-grounded responses** for enterprise-grade AI automation.
 
 <!-- current-status:start -->
-## Current status (2026-12-27)
+## Current status
+
+Last update applied: 2026-12-27.
 
 **Changed in this update**
 
